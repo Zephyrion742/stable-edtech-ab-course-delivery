@@ -1,0 +1,19 @@
+# stable-edtech-ab-course-delivery
+
+> A typed Python service for stable learner A/B assignment and educator reporting.
+
+## What this repository proves
+
+User outcome: Stable course delivery assignment with a typed request boundary and educator report output.
+Use case: edtech-ab-bucketing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `client.resolve_experiment(user_id, flag_key)`
+
+Infrai capabilities used: auth.user.get, flags.get_value
+Runnable entry points: see README.md
+Verification sources: `tests/test_course_experiment.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
